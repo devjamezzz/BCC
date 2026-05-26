@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@300;400;500;600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --safety: #f25d0c;
+  --steel-50: #f4f6f8;
+  --steel-900: #1c242c;
+}
+
+html, body { background: var(--steel-50); color: var(--steel-900); }
+body { font-family: 'IBM Plex Sans Thai Looped', 'Noto Sans Thai', system-ui, sans-serif; }
+
+button { font-family: inherit; }

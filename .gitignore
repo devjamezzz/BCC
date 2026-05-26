@@ -1,0 +1,40 @@
+node_modules
+.next
+out
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+.vscode
+scripts/richmenu-image.*.generated.png
+
+.vercel
+
+# Test artifacts
+coverage/
+test-results/
+playwright-report/
+
+# Claude Code worktree caches
+.claude/worktrees/
+
+.vercel
+
+# Session/cookie dumps (NEVER commit)
+cookies*.txt
+
+# MCP/Claude local config
+.mcp.json
+.claude/
+.omc/
+.kiro/
+
+# Temp/debug
+_pdf_dump.txt
+_extract_pdf.py
+*.code-workspace
+Screenshot_*.png
+
+# Nested duplicate
+LINEX-BOOk-master/
